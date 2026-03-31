@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My To-Do List</h1>
+        
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="What needs to be done?" required>
+            <button type="submit">Add</button>
+        </form>
+        
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="completed">Completed</button>
+        </div>
+        
+        <ul id="todo-list">
+            <!-- Tasks will be added here -->
+        </ul>
+        
+        <div class="stats">
+            <span id="items-left">0 items left</span>
+            <button id="clear-completed">Clear Completed</button>
+        </div>
+    </div>
+
+    <!--Day 1:Color Changer Button-->
+    <button id="color-btn">Change Heading Colors</button>"
+
+    <!--Day 2:Dynamic Paragraph Creator-->
+    <button id="add-paragraph-btn">Add Paragraph</button>
+
+     <!-- Day 3: Image Remover -->
+<button id="remove-images-btn">Remove All Images</button>
+
+<img src="https://via.placeholder.com/100" alt="Example Image">
+<img src="https://via.placeholder.com/120" alt="Example Image">
+<img src="https://via.placeholder.com/150" alt="Example Image">
+
+<!--Day 4:Content Copier-->
+<div id="source" style="border: 1px solid #000; padding: 10px; margin-bottom: 10px;">
+    This is the source content.
+</div>
+
+<div id="target" style="border: 1px solid #000; padding: 10px;">
+    This is the target content.
+</div>
+
+<button id="copy-btn">Copy Content</button>
+
+<!--Day 5: Dark Mode Toggle-->
+<button id="dark-mode-btn">Toggle Dark Mode</button>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>
