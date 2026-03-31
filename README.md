@@ -37,4 +37,4 @@ The mini-project is a *To-Do List application* with daily challenges.
 3. Interact with the To-Do List and daily challenges.
 
 ## Author
-Your Name – GitHub: [nimodee](https://github.com/nimodee)
+Daisy Wairimu – GitHub: [nimodee](https://github.com/nimodee)
